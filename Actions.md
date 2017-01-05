@@ -1,7 +1,10 @@
-## ActionTransaction
+## ActionTransactions
+
+_list of things to process when all turns confirmed or timer runs out or ref pushes go button_
 
 * number of actions performed already (limit check)
 * cost of all actions in queue for the country
+* list of actions queued up by for the country, by the player
 
 
 ##Actions
@@ -29,9 +32,9 @@ What do you want to do boss?
 
 #### Units
 
-* Make Unit
- *  Link to page for making
- *  Display Costs
+* Create Unit
+ *  Link to page for create
+ *  Display Cost to create
  *  Select how many to make, limit by level of area
  *  Payroll cost
 
