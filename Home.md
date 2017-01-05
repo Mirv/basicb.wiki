@@ -2,8 +2,14 @@ Welcome to the basicb wiki!
 
 ##Actions
 
-#### Tax People
 #### Pay People
+
+* Stub - keep the best people possible!
+
+#### Tax People
+
+* Stub - get paid
+
 
 ### Board control
 #### Build Up Border
