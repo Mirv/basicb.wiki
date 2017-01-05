@@ -4,18 +4,17 @@ Listings
 
 Actions
 
-* Tax People
-* Pay People
+#### Tax People
+#### Pay People
 
+#### Units
 * Make Unit
 *  Link to page for making
 *  Display Costs
 *  Select how many, limit by level of area
 *  Send message to anyone's area entered
 *  If any hostile units - Add to list of pending combat
-
-
-* Move Unit
+##### Move Unit
 should check the move allowed
 db should show unit in new location
 should ensure previously occupied spot on map cleared
