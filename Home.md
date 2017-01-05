@@ -1,8 +1,6 @@
 Welcome to the basicb wiki!
 
-Listings
-
-Actions
+##Actions
 
 #### Tax People
 #### Pay People
