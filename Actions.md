@@ -10,8 +10,17 @@
 
 
 ### Board control
+
+What do you want to do boss?
+
 #### Build Up Border
+
+* Stub - the wall just got 10' bigger
+
 #### Build Up County
+
+* Stub - make it taller!
+
 #### Units
 * Make Unit
 *  Link to page for making
