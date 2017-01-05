@@ -2,7 +2,6 @@
 
 ## Administration
 
-
 * registration 
  * Screen Name
  * password?
@@ -12,4 +11,5 @@
 
 ## Game play
 
+* What country they run
 * Track their turns
