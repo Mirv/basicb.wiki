@@ -22,15 +22,17 @@ What do you want to do boss?
 * Stub - make it taller!
 
 #### Units
-* Make Unit
-*  Link to page for making
-*  Display Costs
-*  Select how many, limit by level of area
-*  Send message to anyone's area entered
-*  If any hostile units - Add to list of pending combat
 
-##### Move Unit
-* should check the move allowed
-* db should show unit in new location
-* should ensure previously occupied spot on map cleared
+* Make Unit
+ *  Link to page for making
+ *  Display Costs
+ *  Select how many to make, limit by level of area
+ *  Payroll cost
+
+* Move Unit
+ * should check the move allowed
+ * db should show unit in new location
+ * should ensure previously occupied spot on map cleared
+ *  Send message to anyone's area entered
+ *  If any hostile units - Add to list of pending combat
 
