@@ -1,3 +1,9 @@
+## ActionTransaction
+
+* number of actions performed already (limit check)
+* cost of all actions in queue for the country
+
+
 ##Actions
 
 #### Pay People
