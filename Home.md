@@ -11,6 +11,8 @@ Pay People
 Link to page for making
 Display Costs
 Select how many, limit by level of area
+Send message to anyone's area entered
+If any hostile units - Add to list of pending combat
 
 
 * Move Unit
