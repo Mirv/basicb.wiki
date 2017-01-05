@@ -7,6 +7,7 @@
 * Movement Speed
 * Cost
 * Rate of pay
+* Max hits
 
 
 
