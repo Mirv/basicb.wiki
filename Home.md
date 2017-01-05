@@ -14,5 +14,9 @@ Select how many, limit by level of area
 
 
 * Move Unit
+should check the move allowed
+db should show unit in new location
+should ensure previously occupied spot on map cleared
+
 * Build Up Border
 * Build Up County
