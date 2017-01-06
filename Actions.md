@@ -9,6 +9,8 @@ _list of things to process when all turns confirmed or timer runs out or ref pus
 
 ##Actions
 
+_list of actions available_
+
 #### Pay People
 
 * Stub - keep the best people possible!
