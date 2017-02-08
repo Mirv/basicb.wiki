@@ -4,8 +4,8 @@
 
 ## Process
 
-- [ ] User signs up
-- [ ] User logs in
+- [x] User signs up
+- [x] User logs in
 - [ ] User creates a player / character
 - [ ] player creates a country
 - [ ] neighbors happen
