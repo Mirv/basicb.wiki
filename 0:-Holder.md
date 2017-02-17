@@ -1,5 +1,6 @@
 Random stuff:
 
+tail -f log/development.log
 
 alt+s swap terminal for text editor
 f6 to hide terminal
