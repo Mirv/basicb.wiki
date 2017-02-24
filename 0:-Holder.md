@@ -1,5 +1,7 @@
 Random stuff:
 
+Rails style guide: https://github.com/bbatsov/ruby-style-guide
+
 tail -f log/development.log
 
 alt+s swap terminal for text editor
