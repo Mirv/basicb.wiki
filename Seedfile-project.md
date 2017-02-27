@@ -12,3 +12,6 @@ Independent look ups ...
 * Campaigns have players
 * Campaigns have countries
 
+---
+
+Seedfile primary has a bunch of if statements to control the order...codesmell?  Refactor into more functions to pass results, but this still technically leaves the if statements (although cleaner reading)?
