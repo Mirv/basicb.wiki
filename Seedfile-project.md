@@ -1,4 +1,5 @@
 Generation order / ownership relationships
+
 1. User creates campaigns
 1. Campaign has users assigned to them
 1. User has players
@@ -7,6 +8,7 @@ Generation order / ownership relationships
 1. Countries have states
 
 Independent look ups ...
+
 * Campaigns have players
 * Campaigns have countries
 
