@@ -14,6 +14,6 @@ Independent look ups ...
 
 ---
 
-Seedfile primary has a bunch of if statements to control the order...codesmell?  Refactor into more functions to pass results, but this still technically leaves the if statements (although cleaner reading)?
+
 
 Last work ... need to remove the malformed player thing from db countries table!!!
