@@ -1,5 +1,7 @@
 Random stuff:
 
+Loading modules in rails console:  load "#{Rails.root}/app/classes/filler.rb"
+
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
 tail -f log/development.log
