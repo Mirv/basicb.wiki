@@ -7,11 +7,12 @@ During development - probably easiest to have a drop down of all model / tables
 
 * neighbors
 
-* camp-user
-* camp-country
-* camp-play
+campaigns
+* user
+* country
+* play
 
-* user-campaigns
-* user-countries
-* user-player
-* 
+user
+* campaigns
+* countries
+* player
