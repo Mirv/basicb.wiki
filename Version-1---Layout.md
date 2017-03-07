@@ -8,9 +8,9 @@ During development - probably easiest to have a drop down of all model / tables
 * neighbors
 
 campaigns
-* user
+* user who owns campaign
+* ~~user~~ / player
 * country
-* play
 
 user
 * campaigns
