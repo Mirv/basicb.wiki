@@ -4,9 +4,9 @@
 
 ---
 
-1. Dash should display - 
+1. Dash should display 
 
 * Create campaign
 * Join campaign
 * List of current campaigns to interact with
-* ~~List of old campaigns?~~
+
