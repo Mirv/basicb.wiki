@@ -1,5 +1,11 @@
 Random stuff:
 
+More bootswatch / bootstrap
+
+* https://github.com/plataformatec/simple_form/wiki/Bootstrap-component-helpers
+* How to in cocoon - https://github.com/nathanvda/cocoon#render_options
+* https://github.com/plataformatec/simple_form/issues/1040#issuecomment-40869004
+
 Loading modules in rails console:  load "#{Rails.root}/app/classes/filler.rb"
 
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
