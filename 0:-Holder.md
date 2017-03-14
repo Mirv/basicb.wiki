@@ -1,5 +1,7 @@
 Random stuff:
 
+Rails routes order critical when adding named routes - name route after the resource it's aliasing
+
 More bootswatch / bootstrap
 
 * https://github.com/plataformatec/simple_form/wiki/Bootstrap-component-helpers
