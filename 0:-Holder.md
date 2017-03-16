@@ -6,8 +6,8 @@
 ---
 ### Super villain coding rules ...
 
-Rails routes order critical when adding named routes - name route after the resource it's aliasing
-Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
+* Rails routes order critical when adding named routes - name route after the resource it's aliasing
+* Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
 
 ---
 ### More bootswatch / bootstrap
