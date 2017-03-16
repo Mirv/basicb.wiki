@@ -4,6 +4,7 @@
 - `f6` to hide terminal
 
 Rails routes order critical when adding named routes - name route after the resource it's aliasing
+Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
 
 ---
 ### More bootswatch / bootstrap
