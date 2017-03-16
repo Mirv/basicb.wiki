@@ -1,3 +1,6 @@
+### Setup
+
+* Rename players to participants!
 
 ### Admin 
 
