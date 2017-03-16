@@ -1,8 +1,12 @@
-Random stuff:
+## Random stuff:
+
+- `alt+s` swap terminal for text editor
+- `f6` to hide terminal
 
 Rails routes order critical when adding named routes - name route after the resource it's aliasing
 
-More bootswatch / bootstrap
+---
+### More bootswatch / bootstrap
 
 * https://github.com/plataformatec/simple_form/wiki/Bootstrap-component-helpers
 * How to in cocoon - https://github.com/nathanvda/cocoon#render_options
@@ -12,11 +16,17 @@ Loading modules in rails console:  load "#{Rails.root}/app/classes/filler.rb"
 
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
+---
+### Testing & Debugging
+```
 tail -f log/development.log
 
-alt+s swap terminal for text editor
-f6 to hide terminal
+bin/rails test test/models/article_test.rb:6 # run specific test and line
 
+bin/rails test test/controllers # run all tests from specific directory
+
+rails test test/models/article_test.rb
+```
 https://mattbrictson.com/minitest-and-rails
 https://semaphoreci.com/community/tutorials/how-to-test-rails-models-with-minitest
 railscasts.com/episodes/264-guard?view=asciicast
@@ -27,7 +37,8 @@ always updating... ruby 2.3.1, rails 5+, less-rails fix, before_filter into befo
 
 rvm use default ruby-2.3.1
 
-Devise helpers
+---
+### Devise helpers
 
 -To verify if a user is signed in, use the following helper:
 
