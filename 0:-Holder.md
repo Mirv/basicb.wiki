@@ -2,6 +2,7 @@
 
 - `alt+s` swap terminal for text editor
 - `f6` to hide terminal
+- learn to grep / count files better
 
 ---
 ### Super villain coding rules ...
