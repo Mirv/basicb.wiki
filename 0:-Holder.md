@@ -23,6 +23,8 @@ tail -f log/development.log
 
 bin/rails test test/models/article_test.rb:6 # run specific test and line
 
+$ bin/rails test test/models/article_test.rb -n test_the_truth
+
 bin/rails test test/controllers # run all tests from specific directory
 
 rails test test/models/article_test.rb
