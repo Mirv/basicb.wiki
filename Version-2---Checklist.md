@@ -12,3 +12,4 @@
 ### Random
 
 - [ ] Greet players on login by gender m'lord/lady
+- [ ] Include breadcrumbs from bootswatch slate theme in to show the ~~User~~ > Campaign > Player > Country being acted on?
