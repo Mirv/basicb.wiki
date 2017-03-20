@@ -8,3 +8,7 @@
 - [ ] User invites other users
 - [ ] Users create players
 - [ ] Users create countries or choose them
+
+### Random
+
+- [ ] Greet players on login by gender m'lord/lady
