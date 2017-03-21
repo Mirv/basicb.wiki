@@ -33,6 +33,8 @@ $ bin/rails test test/models/article_test.rb -n test_the_truth
 bin/rails test test/controllers # run all tests from specific directory
 
 rails test test/models/article_test.rb
+
+Capybara  - https://github.com/wojtekmach/minitest-capybara-example/blob/master/test/integration/home_test.rb
 ```
 https://mattbrictson.com/minitest-and-rails
 https://semaphoreci.com/community/tutorials/how-to-test-rails-models-with-minitest
