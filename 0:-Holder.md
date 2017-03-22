@@ -5,6 +5,11 @@
 - learn to grep / count files better
 
 ---
+
+`            <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>
+`
+
+---
 ### Super villain coding rules ...
 
 * Rails routes order critical when adding named routes - name route after the resource it's aliasing
