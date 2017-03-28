@@ -1,3 +1,5 @@
+Note:  `Nothing of the game DSL should touch the devise user table!`
+
 Sign up
 
 1. User is created
