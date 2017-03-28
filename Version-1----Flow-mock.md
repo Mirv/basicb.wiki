@@ -1,6 +1,7 @@
 1. User is created
-1. User page inserts a make dashbutton or I learn to mod confirmation actions on devise
-1. Dash is made
+1. User record made
+1. above triggers a model filter_action to make dashboard record
+
 
 ---
 
