@@ -22,5 +22,8 @@ or
 
 * Create campaign
 * Join campaign
+  * Should provision a new default entry to be edited by player at later time
 * List of current campaigns to interact with
+
+
 
