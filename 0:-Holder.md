@@ -12,6 +12,7 @@
 ---
 ### Super villain coding rules ...
 
+* Though shalt never hide a form attribute & then click the triangle to hide that section of code.
 * Rails routes order critical when adding named routes - name route after the resource it's aliasing
 * Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
 
