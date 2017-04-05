@@ -31,6 +31,8 @@ Rails style guide: https://github.com/bbatsov/ruby-style-guide
 ```
 tail -f log/development.log
 
+byebuy - eval <x>, debug (params) //shows request url, bt //aka backtrace
+
 bin/rails test test/models/article_test.rb:6 # run specific test and line
 
 $ bin/rails test test/models/article_test.rb -n test_the_truth
