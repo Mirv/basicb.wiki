@@ -25,5 +25,8 @@ or
   * Should provision a new default entry to be edited by player at later time
 * List of current campaigns to interact with
 
+---
+
+1. Making a player should assign it to both userplays & dashplayers join tables for tracking.
 
 
