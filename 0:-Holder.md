@@ -10,6 +10,7 @@ heroku config --app basic-borders
 heroku logs --app basic-borders
 https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-from-outside-of-heroku
 https://devcenter.heroku.com/articles/rails-database-connection-behavior
+heroku logs --tail --ps postgres --app basic-borders
 
 ---
 
