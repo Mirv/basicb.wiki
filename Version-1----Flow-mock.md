@@ -25,8 +25,10 @@ or
   * Should provision a new default entry to be edited by player at later time
 * List of current campaigns to interact with
 
----
 
-1. Making a player should assign it to both userplays & dashplayers join tables for tracking.
+* Player creation
+  * Making a player should assign it to both userplays 
+  * dashplayers join tables for tracking at the same time
+  * player should have link made to dashes
 
 
