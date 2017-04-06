@@ -5,6 +5,13 @@
 - learn to grep / count files better
 
 ---
+Heroku
+heroku config --app basic-borders
+heroku logs --app basic-borders
+https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-from-outside-of-heroku
+https://devcenter.heroku.com/articles/rails-database-connection-behavior
+
+---
 
 `            <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>
 `
