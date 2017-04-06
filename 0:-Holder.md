@@ -5,7 +5,9 @@
 - learn to grep / count files better
 
 ---
-Heroku
+### Heroku
+
+https://devcenter.heroku.com/articles/getting-started-with-ruby#define-config-vars
 heroku config --app basic-borders
 heroku logs --app basic-borders
 https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-from-outside-of-heroku
