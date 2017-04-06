@@ -7,7 +7,10 @@
 ---
 ### Heroku
 
-Need to assert db is good & that password is in ENV, then that we used heroku config to pass ENV var to heroku ... https://coderwall.com/p/djrfra/pass-the-database-pwd-to-rails-with-an-environment-variable
+
+* First ... I moved all the files to the root except bin & ...
+* Second ... Need to assert db is good & that password is in ENV, then that we used heroku config to pass ENV var to heroku ... https://coderwall.com/p/djrfra/pass-the-database-pwd-to-rails-with-an-environment-variable
+* Clear
 
 https://devcenter.heroku.com/articles/getting-started-with-ruby#define-config-vars
 heroku local // set up the local vars
