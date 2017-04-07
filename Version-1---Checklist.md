@@ -1,6 +1,7 @@
 ## Categories
 
 - [ ] Cheerios
+- [ ] Change user/pass for postgres db
 
 ## Process
 
