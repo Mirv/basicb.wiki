@@ -23,6 +23,15 @@ https://devcenter.heroku.com/articles/rails-database-connection-behavior
 heroku logs --tail --ps postgres --app basic-borders
 
 ---
+PSQL - postgres
+
+> https://community.c9.io/t/setting-up-postgresql/1573
+> https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
+
+Official 
+
+> http://www.postgresqltutorial.com/postgresql-create-database/
+---
 
 `            <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>
 `
