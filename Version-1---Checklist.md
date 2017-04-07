@@ -5,8 +5,8 @@
 
 ## Process
 
-- [ ] Setup ENV to hold db user/pass
-- [ ] Set default dir to basicB
+- [x] Setup ENV to hold db user/pass
+- [x] Set default dir to basicB
 - [x] User signs up
 - [x] User logs in
 - [ ] User creates a player / character
