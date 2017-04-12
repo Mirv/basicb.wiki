@@ -9,7 +9,7 @@
 - [x] Set default dir to basicB
 - [x] User signs up
 - [x] User logs in
-- [ ] User creates a player / character
+- [x] User creates a player / character
 - [ ] player creates a country
 - [ ] neighbors happen
 - [ ] display campaign
