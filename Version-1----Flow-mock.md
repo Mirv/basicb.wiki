@@ -8,7 +8,7 @@ Sign up
 ---
 
 Make campaign
-1.  Set session with dash_id
+1.  Set variable with dash_id
 1.  Click new campaign & get redirected to that controller
 1.  Either raw create of each table 
 or
@@ -27,8 +27,8 @@ or
 
 
 * Player creation
-  * Making a player should assign it to both userplays 
-  * dashplayers join tables for tracking at the same time
-  * player should have link made to dashes
+  * Obvious create a player, if that succeeds ...
+    * Making a player should assign it to both userplays 
+    * player should have link made to dashes (dashplayers join table)
 
 
