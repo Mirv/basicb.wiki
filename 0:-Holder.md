@@ -83,7 +83,11 @@ always updating... ruby 2.3.1, rails 5+, less-rails fix, before_filter into befo
 ...your stuff is never loading...https://hackhands.com/rails-nameerror-uninitialized-constant-class-solution/
 
 rvm use default ruby-2.3.1
+---
+### config alterations
 
+- For models sub dirs - [Link](http://stackoverflow.com/questions/18934115/rails-4-organize-rails-models-in-sub-path-without-namespacing-models)
+- For seeds - [Link to namespaced](http://stackoverflow.com/questions/19872271/adding-a-custom-seed-file)
 ---
 ### Devise helpers
 
