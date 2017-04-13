@@ -25,6 +25,7 @@ heroku logs --tail --ps postgres --app basic-borders
 ---
 PSQL - postgres
 
+> Start service ... sudo service postgresql start
 > https://community.c9.io/t/setting-up-postgresql/1573
 > https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
 
