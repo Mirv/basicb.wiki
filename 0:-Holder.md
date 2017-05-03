@@ -58,6 +58,8 @@ Rails style guide: https://github.com/bbatsov/ruby-style-guide
 ---
 ### Testing & Debugging
 ```
+rails console -e=test
+
 tail -f log/development.log
 
 byebuy - eval <x>, debug (params) //shows request url, bt //aka backtrace
