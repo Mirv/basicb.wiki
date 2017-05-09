@@ -60,6 +60,8 @@ Rails style guide: https://github.com/bbatsov/ruby-style-guide
 ```
 rails console -e=test
 
+>> location = Movie.instance_method(:average_stars).source_location
+
 tail -f log/development.log
 
 byebuy - eval <x>, debug (params) //shows request url, bt //aka backtrace
