@@ -24,8 +24,8 @@ heroku logs --tail --ps postgres --app basic-borders
 
 ---
 Unix Commandline tools ... grep / awk / sed / etc
-`grep <blah> file`
-`cntrl+r search cmd history`
+> `grep <blah> file`
+> `cntrl+r search cmd history`
 ---
 PSQL - postgres
 
