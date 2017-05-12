@@ -23,6 +23,10 @@ https://devcenter.heroku.com/articles/rails-database-connection-behavior
 heroku logs --tail --ps postgres --app basic-borders
 
 ---
+Unix Commandline tools ... grep / awk / sed / etc
+`grep <blah> file`
+`cntrl+r search cmd history`
+---
 PSQL - postgres
 
 > Start service ... sudo service postgresql start
