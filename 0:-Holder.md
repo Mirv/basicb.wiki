@@ -115,3 +115,4 @@ rvm use default ruby-2.3.1
 ---
 sort cat tail | > uniq (only dupes next to each other, sort first)
 * sed 's/<target>/<replace with>' ... also with a /g at the end for global replacement on the line
+* nano / PS1 (console) / HOME / PATH
