@@ -111,3 +111,7 @@ rvm use default ruby-2.3.1
 -You can access the session for this scope:
 
 -user_session
+
+---
+sort cat tail | > uniq (only dupes next to each other, sort first)
+* sed 's/<target>/<replace with>' ... also with a /g at the end for global replacement on the line
