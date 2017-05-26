@@ -116,3 +116,22 @@ rvm use default ruby-2.3.1
 sort cat tail | > uniq (only dupes next to each other, sort first)
 * sed 's/<target>/<replace with>' ... also with a /g at the end for global replacement on the line
 * nano / PS1 (console) / HOME / PATH
+
+--- 
+
+Cloud9
+```
+Step 1. Create a Cloud9 workspace.
+On the Cloud9 dashboard, click “Create a new workspace”.
+Enter a Workspace Name (e.g. “fiveminute-api”)
+Enter a Description (e.g. “Sample Rails 5 API with Postgres”)
+Select the “Blank” template
+Feel free to leave all other fields at the defaults
+Click “Create Workspace” and wait for your workspace to load up.
+Step 2. Install Node.js
+Update apt-get and install Node.js by entering the following at the shell prompt you see in your workspace.
+$ sudo apt-get update
+$ sudo apt-get install nodejs
+Step 3. Install Rails
+$ gem install rails -v ‘5.0’
+```
