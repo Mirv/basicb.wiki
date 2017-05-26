@@ -134,4 +134,9 @@ $ sudo apt-get update
 $ sudo apt-get install nodejs
 Step 3. Install Rails
 $ gem install rails -v ‘5.0’
+$ rails new /home/ubuntu/workspace --api --database=postgresql
+
+... adapt or merge ...
+
+$ rails new todos-api --api -T
 ```
