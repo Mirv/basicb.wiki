@@ -64,7 +64,7 @@ Rails style guide: https://github.com/bbatsov/ruby-style-guide
 ---
 ### Testing & Debugging
 ```
-raise params.inspect  # Pulls hash of params out of rails controller
+[raise | abort] params.inspect  # Pulls hash of params out of rails controller
 
 rails console -e=test
 
