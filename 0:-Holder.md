@@ -1,3 +1,5 @@
+add method missing to class to get rails to magic your methods incase of typos
+
 ## Random stuff:
 
 - `alt+s` swap terminal for text editor
