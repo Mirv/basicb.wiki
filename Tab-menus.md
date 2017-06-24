@@ -1,3 +1,9 @@
+http://techiferous.com/2011/03/tutorial-for-adding-tabs-to-rails-using-tabulous/
+https://github.com/weppos/tabs_on_rails
+Making custom tabs work with tabsonrails https://stackoverflow.com/questions/3386128/custom-tab-builder-with-tabs-on-rails-plugin
+
+
+
 <ul class="nav nav-tabs">
     <li class="active"><%= link_to "Home", home_path %></li>
     <li><%= link_to "Workouts", workouts_path %></li>
