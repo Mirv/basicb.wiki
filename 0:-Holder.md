@@ -33,10 +33,10 @@ Unix Commandline tools ... grep / awk / sed / etc
 ---
 PSQL - postgres
 
-> Start service ... sudo service postgresql start
-> https://community.c9.io/t/setting-up-postgresql/1573
-> https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
-> https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
+> * Start service ... sudo service postgresql start
+> * https://community.c9.io/t/setting-up-postgresql/1573
+> * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
+> * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
 
 Official 
 
@@ -58,7 +58,7 @@ Official
 
 * https://github.com/plataformatec/simple_form/wiki/Bootstrap-component-helpers
 * How to in cocoon - https://github.com/nathanvda/cocoon#render_options
-* https://github.com/plataformatec/simple_form/issues/1040#issuecomment-40869004
+* This is the setup process in detail:  https://github.com/plataformatec/simple_form/issues/1040#issuecomment-40869004
 
 Loading modules in rails console:  load "#{Rails.root}/app/classes/filler.rb"
 Checking all load paths - `bin/rails runner 'p ActiveSupport::Dependencies.autoload_paths'`
