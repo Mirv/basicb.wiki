@@ -35,6 +35,7 @@ PSQL - postgres
 
 > Start service ... sudo service postgresql start
 > https://community.c9.io/t/setting-up-postgresql/1573
+> https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
 > https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
 
 Official 
