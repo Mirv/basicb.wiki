@@ -10,14 +10,14 @@
 - [x] User signs up
 - [x] User logs in
 - [x] User creates a player / character
-- [ ] player creates a country
+- [x] player creates a country
 - [ ] neighbors happen
 - [ ] display campaign
 
 ### Countries
 
-- [ ] view countries from campaign
-- [ ] manage country size
+- [x] view countries from campaign
+- [x] manage country size
 
 ### Units / Armies
 
