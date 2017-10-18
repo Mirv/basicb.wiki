@@ -16,6 +16,7 @@ add method missing to class to get rails to magic your methods incase of typos
 * Second ... Need to assert db is good & that password is in ENV, then that we used heroku config to pass ENV var to heroku ... https://coderwall.com/p/djrfra/pass-the-database-pwd-to-rails-with-an-environment-variable
 * Clear
 
+```
 https://devcenter.heroku.com/articles/getting-started-with-ruby#define-config-vars
 heroku local // set up the local vars
 heroku config // view vars using 
@@ -25,6 +26,7 @@ heroku logs --app basic-borders
 https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-from-outside-of-heroku
 https://devcenter.heroku.com/articles/rails-database-connection-behavior
 heroku logs --tail --ps postgres --app basic-borders
+```
 
 ---
 Unix Commandline tools ... grep / awk / sed / etc
@@ -43,8 +45,7 @@ Official
 > http://www.postgresqltutorial.com/postgresql-create-database/
 ---
 
-`            <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>
-`
+`  <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>`
 
 ---
 ### Super villain coding rules ...
