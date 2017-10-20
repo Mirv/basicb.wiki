@@ -1,14 +1,24 @@
 # Requirements
 
-## User table
+## Interfacing models
 
-For devise to hook into - perhaps as some point this becomes
+#### Player table
 
-## Devise
+The character/player/entity in the game that controls the country/organization.
+
+#### Country table
+
+The country/organization that ultimately controls the elements/entities
+
+#### User table
+
+For devise to hook into - perhaps as some point this becomes internally namespaced & a helper provided to access
+
+#### Devise
 
 The authentication system
 
-## Messaging system for reporting 
+#### Messaging system for reporting 
 
 devise style layout call in `app/views/layouts/application.html.haml` ...
 
