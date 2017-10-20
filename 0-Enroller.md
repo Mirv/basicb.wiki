@@ -6,7 +6,7 @@ Logging into a game & playing the game are two separate concerns.  Enroller is a
 
 This is accomplished via some migration tables & helpers.
 
-The migration tables establish the has_many: :through relationships to allow a user entity to play multiple games or run multiple games as they choose.  The helpers provide connection from the dash board to the game, hooks for you to load nested tables for displaying which games the user chooses to view / play.
+The migration tables establish the `has_many: :through` relationships to allow a user entity to play multiple games or run multiple games as they choose.  The helpers provide connection from the dash board to the game, hooks for you to load nested tables for displaying which games the user chooses to view / play.
  
 
 # Requirements
