@@ -1,6 +1,6 @@
 #  About
 
-## Enroller
+#### Enroller
 
 Logging into a game & playing the game are two separate concerns.  Enroller is a multi-tenant rails engine that handles the user creation / login link (via Devise) & connecting it to the actual game logic.  
 
@@ -11,7 +11,7 @@ The migration tables establish the has_many: :through relationships to allow a u
 
 # Requirements
 
-## Interfacing models
+### Interfacing models
 
 #### Player table
 
