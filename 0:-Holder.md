@@ -74,6 +74,10 @@ Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
 rails console -e=test
 
+```
+2.3.1 :028 > ary = Dash.reflect_on_all_associations.select { |a| a.options[:dependent] == :destroy }.map(&:name)
+```
+
 >> location = Movie.instance_method(:average_stars).source_location
 
 tail -f log/development.log
