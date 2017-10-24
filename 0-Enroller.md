@@ -13,6 +13,10 @@ The migration tables establish the `has_many: :through` relationships to allow a
 
 ### Interfacing models
 
+#### Tracking table
+
+The table organizing the enrollment & holding all the rows which were created in the process of signing a user up.  Hoping to set this up by initializer file to generate migration. 
+
 #### Player table
 
 The character/player/entity in the game that controls the country/organization.
