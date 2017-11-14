@@ -53,6 +53,7 @@ Official
 * Though shalt never hide a form attribute & then click the triangle to hide that section of code.
 * Rails routes order critical when adding named routes - name route after the resource it's aliasing
 * Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
+* My error fixes will always contain a link in issues to the codebase with solution
 
 ---
 ### More bootswatch / bootstrap
