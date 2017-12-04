@@ -36,5 +36,4 @@
 - [ ] check if armies occupy anything
 - [ ] resolve any fights
 
-
-
+List of partials used for Enroller section - [Link](https://github.com/Mirv/basicb/wiki/Enroller---Partials-list-&-usage)
