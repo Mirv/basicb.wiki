@@ -68,6 +68,10 @@ Checking all load paths - `bin/rails runner 'p ActiveSupport::Dependencies.autol
 
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
+Rails relationships ...
+
+has_one is NOT has_many ... creating & building require special methods create_<model> or build_<model> ... [Link](http://guides.rubyonrails.org/association_basics.html#the-has-one-through-association)
+
 ---
 ### Testing & Debugging
 ```
