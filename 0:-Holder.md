@@ -85,7 +85,14 @@ rails console -e=test
 
 >> location = Movie.instance_method(:average_stars).source_location
 
-tail -f log/development.log
+>> tail -f log/development.log
+```
+require "pp"
+pp User.reflect_on_all_associations
+If doing this in irb, then 
+```
+>> pp User.reflect_on_all_associations; nil   ## The pp (pretty-print) library formats nested inspects pretty nicely.
+
 
 byebuy - eval <x>, debug (params) //shows request url, bt //aka backtrace
 
