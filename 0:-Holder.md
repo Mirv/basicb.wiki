@@ -54,6 +54,7 @@ Official
 * Rails routes order critical when adding named routes - name route after the resource it's aliasing
 * Never ever capitolize your column names for scaffolds when declaring :references ... 'Xxx:references' -> 'xxx:references'
 * My error fixes will always contain a link in issues to the codebase with solution
+* Use .&, .try, .try-try etc to dodge nil [Link](http://mitrev.net/2015/06/07/the-null-object-pattern/)
 
 ---
 ### More bootswatch / bootstrap
