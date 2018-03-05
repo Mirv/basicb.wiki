@@ -92,6 +92,8 @@ rails console -e=test
 
 Cleaning up console ...
 
+* Stackoverflow w/solid answers - [Link](https://stackoverflow.com/questions/4929078/how-to-sign-in-a-user-using-devise-from-a-rails-console)
+
 * Link to signing into devise via console - need to disable the crsf token or such  - [link](http://www.timbiden.com/log-authenticated-devise-user-rails-console/)
 
 ```
