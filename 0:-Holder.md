@@ -89,6 +89,11 @@ rails console -e=test
 >> location = Movie.instance_method(:average_stars).source_location
 
 >> tail -f log/development.log
+
+Cleaning up console ...
+
+* Link to signing into devise via console - need to disable the crsf token or such  - [link](http://www.timbiden.com/log-authenticated-devise-user-rails-console/)
+
 ```
 require "pp"
 pp User.reflect_on_all_associations
