@@ -69,6 +69,7 @@ Loading modules in rails console:
 ```
 load "#{Rails.root}/app/classes/filler.rb"
 ```
+Console tricks - [Link](https://rubyplus.com/articles/3461-Console-Tricks-in-Rails-5)
 Checking all load paths - `bin/rails runner 'p ActiveSupport::Dependencies.autoload_paths'`
 Checking secrets in console - `Rails.applications.secrets`
 Trying to load env in console `require dotenv` - [Link](https://stackoverflow.com/questions/29823257/env-not-being-loaded-in-test-environment-in-rails-with-rspec)
