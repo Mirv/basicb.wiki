@@ -71,7 +71,7 @@ load "#{Rails.root}/app/classes/filler.rb"
 ```
 Checking all load paths - `bin/rails runner 'p ActiveSupport::Dependencies.autoload_paths'`
 Checking secrets in console - `Rails.applications.secrets`
-
+Trying to load env in console `require dotenv` - [Link](https://stackoverflow.com/questions/29823257/env-not-being-loaded-in-test-environment-in-rails-with-rspec)
 
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
