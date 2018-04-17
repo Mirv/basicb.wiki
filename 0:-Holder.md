@@ -1,3 +1,8 @@
+https://ruby-doc.com/docs/ProgrammingRuby/html/irb.htmlhttps://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
+
+https://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
+https://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
+
 https://www.youtube.com/watch?v=29MAL8pJImQ&feature=youtu.be&t=12s
 
 add method missing to class to get rails to magic your methods incase of typos
