@@ -1,4 +1,4 @@
-https://ruby-doc.com/docs/ProgrammingRuby/html/irb.htmlhttps://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
+https://www.digitalocean.com/community/tutorials/how-to-use-irb-to-explore-ruby
 
 https://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
 https://ruby-doc.com/docs/ProgrammingRuby/html/irb.html
