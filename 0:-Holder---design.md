@@ -1,0 +1,1 @@
+Scopes - pundit should only have individual/role type permissions for their scopes.  To further elaborate, areas of responsibility for pundit should not include things like is it published or a draft as that's business logic.
