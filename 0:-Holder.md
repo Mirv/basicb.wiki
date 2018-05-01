@@ -78,6 +78,7 @@ Console tricks - [Link](https://rubyplus.com/articles/3461-Console-Tricks-in-Rai
 Checking all load paths - `bin/rails runner 'p ActiveSupport::Dependencies.autoload_paths'`
 Checking secrets in console - `Rails.applications.secrets`
 Trying to load env in console `require dotenv` - [Link](https://stackoverflow.com/questions/29823257/env-not-being-loaded-in-test-environment-in-rails-with-rspec)
+Fixes for rails directory - https://blog.bigbinary.com/2016/01/14/rails-5-supports-rake-commands-using-rails.html
 
 Rails style guide: https://github.com/bbatsov/ruby-style-guide
 
