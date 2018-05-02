@@ -9,3 +9,5 @@
     end
   end
 ```
+
+Administrate - [Tutorial](https://medium.com/@andrewmtodd/how-to-set-up-thoughtbot-s-administrate-gem-in-a-new-rails-project-15f09ffd0f5d),  [Official Installation Guide](http://administrate-prototype.herokuapp.com/getting_started)
