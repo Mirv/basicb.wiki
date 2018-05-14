@@ -38,19 +38,6 @@ Unix Commandline tools ... grep / awk / sed / etc
 > `grep <blah> file`
 > `cntrl+r search cmd history`
 ---
-PSQL - postgres
-
-> * some user doesn't exist on fresh install (os directory most of time) - https://stackoverflow.com/questions/48177191/linux-fedora-cannot-run-psql-command-in-terminal-role-does-not-exist
-> * sudo apt update && sudo apt install postgres libpg-dev && gem install pg # Jared's magic
-> * Start service ... sudo service postgresql start
-> * https://community.c9.io/t/setting-up-postgresql/1573
-> * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
-> * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
-
-Official 
-
-> http://www.postgresqltutorial.com/postgresql-create-database/
----
 
 `  <%= f.submit(@recipe.new_record? ? 'Create Recipe' : 'Edit Recipe', class: "btn btn-success")%>`
 
@@ -165,6 +152,20 @@ sort cat tail | > uniq (only dupes next to each other, sort first)
 * nano / PS1 (console) / HOME / PATH
 
 --- 
+---
+PSQL - postgres
+
+> * some user doesn't exist on fresh install (os directory most of time) - https://stackoverflow.com/questions/48177191/linux-fedora-cannot-run-psql-command-in-terminal-role-does-not-exist
+> * sudo apt update && sudo apt install postgres libpg-dev && gem install pg # Jared's magic
+> * sudo apt-get install postgresql libpq-dev  # jared's last step of fix to install files for postgres
+> * Start service ... sudo service postgresql start
+> * https://community.c9.io/t/setting-up-postgresql/1573
+> * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
+> * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
+
+Official 
+
+> http://www.postgresqltutorial.com/postgresql-create-database/
 
 Cloud9
 ```
