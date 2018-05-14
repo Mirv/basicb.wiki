@@ -40,6 +40,7 @@ Unix Commandline tools ... grep / awk / sed / etc
 ---
 PSQL - postgres
 
+> * sudo apt update && sudo apt install postgres libpg-dev && gem install pg # Jared's magic
 > * Start service ... sudo service postgresql start
 > * https://community.c9.io/t/setting-up-postgresql/1573
 > * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
