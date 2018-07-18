@@ -188,3 +188,9 @@ $ rails new /home/ubuntu/workspace --api --database=postgresql
 
 $ rails new todos-api --api -T
 ```
+
+---
+
+setup ... 
+
+`bundle exec rake rails:update:bin`
