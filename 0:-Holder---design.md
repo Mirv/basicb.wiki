@@ -1,3 +1,10 @@
+nullpattern for guest user - http://aspiringwebdev.com/supporting-guest-users-in-a-rails-app/
+---
+rails model enums - https://naturaily.com/blog/ruby-on-rails-enum
+---
+
+Jquery management system for models - lightweight & MIT licsense
+---
 
 Class variables versus pushing class instance variables into the eigen class
 
