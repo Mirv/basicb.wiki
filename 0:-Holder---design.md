@@ -1,4 +1,6 @@
 nullpattern for guest user - http://aspiringwebdev.com/supporting-guest-users-in-a-rails-app/
+* https://robots.thoughtbot.com/if-you-gaze-into-nil-nil-gazes-also-into-you
+
 ---
 rails model enums - https://naturaily.com/blog/ruby-on-rails-enum
 ---
