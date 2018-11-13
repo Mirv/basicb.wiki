@@ -158,7 +158,9 @@ PSQL - postgres
 > * some user doesn't exist on fresh install (os directory most of time) - https://stackoverflow.com/questions/48177191/linux-fedora-cannot-run-psql-command-in-terminal-role-does-not-exist
 > * sudo apt update && sudo apt install postgres libpg-dev && gem install pg # Jared's magic
 > * sudo apt-get install postgresql libpq-dev  # jared's last step of fix to install files for postgres
-> * Start service ... sudo service postgresql start
+> * Start service ... `sudo service postgresql start`
+> * `echo "alias dbup='sudo service postgresql start'" >> ~/bash_aliases`
+> * refresh `source ~/.bash_profile`
 > * https://community.c9.io/t/setting-up-postgresql/1573
 > * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
 > * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
