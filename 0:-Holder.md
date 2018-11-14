@@ -166,6 +166,7 @@ PSQL - postgres
 > * https://community.c9.io/t/setting-up-postgresql/1573
 > * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
 > * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
+> * can alter connection style from os supplied user (ubuntu or postgres) with nil password to md5 or the more secure ... `sudo vi /etc/postgresql/9.3/main/pg_hba.conf`
 
 Official 
 
