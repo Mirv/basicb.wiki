@@ -161,6 +161,7 @@ PSQL - postgres
 > * Start service ... `sudo service postgresql start`
 > * `echo "alias dbup='sudo service postgresql start'" >> ~/bash_aliases`
 > * refresh `source ~/.bash_profile`
+> * `sudo service postgresql reload` to start/stop changes instead
 > * https://community.c9.io/t/setting-up-postgresql/1573
 > * https://community.c9.io/t/default-sudo-password/955/2 - passwords for CLOUD9
 > * https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql
