@@ -32,7 +32,15 @@ https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-fr
 https://devcenter.heroku.com/articles/rails-database-connection-behavior
 heroku logs --tail --ps postgres --app basic-borders
 ```
+Secretkey handling ... [link](https://stackoverflow.com/questions/18556955/heroku-config-secret-key-base-error)
+1. set .gitignore to not handle the file
+2. once heroku app is pushed first time with `heroku create <name>` then in config vars paste it
 
+Alt 1 & 2 rely on environmental variables holding the keys then feeding them into heroku console by hand or script (pushing a file specially to just heroku not git repo)
+
+Alternative 1: if desired use yml style env variable reading in database.yml `<%= ENV['SECRET_TOKEN'] %>`
+
+Alternative 2:  don't ignore `secret_key_base=ENV['SECRET_TOKEN']`
 ---
 Unix Commandline tools ... grep / awk / sed / etc
 > `grep <blah> file`
