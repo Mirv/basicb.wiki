@@ -14,7 +14,7 @@ add method missing to class to get rails to magic your methods incase of typos
 - learn to grep / count files better
 
 ---
-### Heroku
+## Heroku
 
 
 * First ... I moved all the files to the root except bin & ...
@@ -32,7 +32,8 @@ https://devcenter.heroku.com/articles/connecting-to-heroku-postgres-databases-fr
 https://devcenter.heroku.com/articles/rails-database-connection-behavior
 heroku logs --tail --ps postgres --app basic-borders
 ```
-Secretkey handling ... [link](https://stackoverflow.com/questions/18556955/heroku-config-secret-key-base-error)
+## Secretkey handling 
+... [link](https://stackoverflow.com/questions/18556955/heroku-config-secret-key-base-error)
 1. set .gitignore to not handle the file
 2. once heroku app is pushed first time with `heroku create <name>` then in config vars paste it
 
@@ -41,6 +42,10 @@ Alt 1 & 2 rely on environmental variables holding the keys then feeding them int
 Alternative 1: if desired use yml style env variable reading in database.yml `<%= ENV['SECRET_TOKEN'] %>`
 
 Alternative 2:  don't ignore `secret_key_base=ENV['SECRET_TOKEN']`
+
+### Setting a secret
+
+rake secret ( always add in a few hex-bits here at beginning or end incase the hashing algorithm is comprimised )
 ---
 Unix Commandline tools ... grep / awk / sed / etc
 > `grep <blah> file`
