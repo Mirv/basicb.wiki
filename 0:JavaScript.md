@@ -1,3 +1,19 @@
 * Naming in JS - [Link](https://medium.freecodecamp.org/javascript-naming-conventions-dos-and-don-ts-99c0e2fdd78a)
 * VueJS w/o CLI - [Link](https://medium.freecodecamp.org/how-to-create-a-vue-js-app-using-single-file-components-without-the-cli-7e73e5b8244f)
 * Virtual dom from scratch - [Link](https://www.youtube.com/watch?v=85gJMUEcnkc&ab_channel=TechTalksYLD)
+* Common Mistakes - [Link](https://medium.freecodecamp.org/common-mistakes-to-avoid-while-working-with-vue-js-10e0b130925b)
+* How to Build Vue Components like a Pro - [Link](https://blog.bitsrc.io/how-to-build-vue-components-like-a-pro-fd89fd4d524d)
+* 7 Ways to Define VueJS templates - [Link](https://vuejsdevelopers.com/2017/03/24/vue-js-component-templates/)
+* Avoid Dom mounted VueJS tempaltes - [Link](https://vuejsdevelopers.com/2017/09/17/vue-js-avoid-dom-templates/)
+
+```<div id="app"></div>
+new Vue({
+  el: '#app',
+  components: {
+    App
+  },
+  render: function(createElement) {
+    return createElement(App);
+  }
+}) 
+```
