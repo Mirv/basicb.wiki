@@ -16,3 +16,7 @@ new Vue({
 }) 
 ```
 `*` See History of render - [Link](https://github.com/vuejs-templates/webpack-simple/issues/29#issuecomment-312902539)
+
+---
+
+VueJS reactivity - [Link](https://vuejsdevelopers.com/2017/03/05/vue-js-reactivity/) - aka  If you add/delete property after Vue has instantiated.  Vue does not know about it. - EX: lifehook cycle
