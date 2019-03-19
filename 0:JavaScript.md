@@ -1,0 +1,1 @@
+* Naming in JS - [Link](https://medium.freecodecamp.org/javascript-naming-conventions-dos-and-don-ts-99c0e2fdd78a)
