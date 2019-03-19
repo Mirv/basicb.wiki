@@ -19,4 +19,4 @@ new Vue({
 
 ---
 
-VueJS reactivity - [Link](https://vuejsdevelopers.com/2017/03/05/vue-js-reactivity/) - aka  If you add/delete property after Vue has instantiated.  Vue does not know about it. - EX: lifehook cycle
+VueJS reactivity - [Link](https://vuejsdevelopers.com/2017/03/05/vue-js-reactivity/) - aka  If you add/delete property after Vue has instantiated.  Vue does not know about it. - EX: lifehook cycle.  So you either `Vue.set(<whatever>, <blah>)` or `var <whatever> = <blah>;`
