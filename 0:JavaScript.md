@@ -19,4 +19,4 @@ new Vue({
 
 ---
 
-VueJS reactivity - [Link](https://vuejsdevelopers.com/2017/03/05/vue-js-reactivity/) - aka  If you add/delete property after Vue has instantiated.  Vue does not know about it. - EX: lifehook cycle.  So you either `Vue.set(<whatever>, <blah>)` or `var <whatever> = <blah>;`
+VueJS reactivity - [Link](https://vuejsdevelopers.com/2017/03/05/vue-js-reactivity/) - aka  If you add/delete property after Vue has instantiated.  Vue does not know about it. - EX: lifehook cycle.  So you either `Vue.set(<whatever>, <blah>)` or `var <whatever> = <blah>;`.  Vue wraps array methods like push, splice etc so they will also trigger view updates.
