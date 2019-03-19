@@ -5,6 +5,11 @@
 * How to Build Vue Components like a Pro - [Link](https://blog.bitsrc.io/how-to-build-vue-components-like-a-pro-fd89fd4d524d)
 * 7 Ways to Define VueJS templates - [Link](https://vuejsdevelopers.com/2017/03/24/vue-js-component-templates/)
 * Avoid Dom mounted VueJS tempaltes - [Link](https://vuejsdevelopers.com/2017/09/17/vue-js-avoid-dom-templates/)
+https://medium.freecodecamp.org/how-to-improve-your-javascript-skills-by-writing-your-own-web-development-framework-eed2226f190
+https://medium.com/dailyjs/stop-painful-javascript-debug-and-embrace-intellij-with-source-map-6fe68eda8555
+https://medium.com/dailyjs/tracing-or-debugging-vue-js-reactivity-the-computed-tree-9da0ba1df5f9
+https://medium.com/dailyjs/i-never-understood-javascript-closures-9663703368e8
+https://medium.com/dailyjs/data-visualization-libraries-for-react-developers-in-2019-a2b9c01262f8
 
 ```<div id="app"></div>
 new Vue({
