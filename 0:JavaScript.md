@@ -12,8 +12,7 @@ new Vue({
   components: {
     App
   },
-  render: function(createElement) {
-    return createElement(App);
-  }
+  render: h => h(App);  // ES6 compliant*
 }) 
 ```
+`*` See History of render - [Link](https://github.com/vuejs-templates/webpack-simple/issues/29#issuecomment-312902539)
