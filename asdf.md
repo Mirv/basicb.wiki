@@ -27,8 +27,8 @@ _verify installed_
  * `gem install libv8 -v '{insert version}' -- --with-system-v8` fixes v8 install issues on win7
 bundle install 
  * it also seems to require having python installed - which is in `C:\Cygwin64\bin` for me due to cygwin as dl tool
-
-
+ * gem install sqlite3 too
+ * comment out ruby racer
 
 ---
  aids & shortcuts
