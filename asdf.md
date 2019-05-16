@@ -1,12 +1,15 @@
 ## Install order
 
-ruby on rails install
+ruby on rails _into windows file system_
 
 mscode
 * in compiler after you setup project space, save the project settings as file
 * add extensions for ruby, rails ... this is just the hook, not installer though
+
 virtualbox 
+
 vagrant for virtualbox
+
 cygwin
 * curl
  * rvm to handle ruby versions
@@ -15,6 +18,15 @@ cygwin
 * pip
 * python
 * ansible
+
+_return to ms code_
+
+_verify installed_
+* ruby -v, rails -v, bundler -v (gem install bundler it)
+* install issue found ...
+ * `gem install libv8 -v '{insert version}' -- --with-system-v8` fixes v8 install issues on win7
+bundle install 
+ * it also seems to require having python installed - which is in `C:\Cygwin64\bin` for me due to cygwin as dl tool
 
 
 
