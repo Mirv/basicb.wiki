@@ -16,3 +16,5 @@ Included C:\curl;C:\Cygwin\bin
 
 need ansible to be in path now for the deploy
 
+Bash needs to be wrapped for env/path so do ' "$PATH" ' without 's
+
