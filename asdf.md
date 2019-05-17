@@ -48,3 +48,9 @@ Steps:
 
 gem list bcrypt | cut -d" " -f1 | xargs gem uninstall -aIx
 
+---
+
+Remove:  
+
+/src/test_remove/*
+
