@@ -46,5 +46,5 @@ Bash needs to be wrapped for env/path so do ' "$PATH" ' without 's
 
 Steps:
 
-
+gem list bcrypt | cut -d" " -f1 | xargs gem uninstall -aIx
 
