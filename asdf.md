@@ -56,6 +56,7 @@ Remove:
 
 ---
 
-Test
+Test 
 
-- touch works in home (under base setup tasks, command)
+Ansible - touch doesn't works in home (under base setup tasks, command)
+Next fake - rake or bash script to install ansible?
