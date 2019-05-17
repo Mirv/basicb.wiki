@@ -56,7 +56,7 @@ Remove:
 
 ---
 
-Test 
+Test - 
 
 Ansible - touch doesn't works in home (under base setup tasks, command)
 Next fake - rake or bash script to install ansible?
@@ -91,3 +91,33 @@ source ~/.bash_profile
 rbenv install -v 2.2.3
 rbenv global 2.2.3
 ```
+
+# disable logging to save time on gems
+`echo "gem: --no-document" > ~/.gemrc`
+
+gem install bundler
+gem install rails
+rbenv rehash
+
+# javascript for parts of rails
+
+`sudo add-apt-repository ppa:chris-lea/node.js`
+-  enter to continue
+
+# setup install files for node now
+`sudo apt-get update`
+
+# run install of node
+`sudo apt-get install nodejs`
+-  Y to continue
+---
+
+ruby, rails, node, python, ansible
+
+Success!
+
+---
+
+Phase 4 - virtubox with dual servers
+
+Phase 5 - can i vagrant a virtualbox which brings up another virtualbox with ansible?
