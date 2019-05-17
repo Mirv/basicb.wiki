@@ -54,3 +54,8 @@ Remove:
 
 /src/test_remove/*
 
+---
+
+Test
+
+- touch works in home (under base setup tasks, command)
