@@ -62,16 +62,19 @@ Ansible - touch doesn't works in home (under base setup tasks, command)
 Next fake - rake or bash script to install ansible?
 
 # installing ansible
-`sudo apt-get update && sudo apt-get install software-properties-common` 
-#  - no effect since packages are new already from provisioning?
-`sudo apt-add-repository ppa:ansible/ansible`
-#  - had to hit enter to dl 
-` sudo apt-get update && sudo apt-get install ansible`
+```
+sudo apt-get update && sudo apt-get install software-properties-common
+ - no effect since packages are new already from provisioning?
+sudo apt-add-repository ppa:ansible/ansible
+ - had to hit enter to dl 
+ sudo apt-get update && sudo apt-get install ansible
+```
 
 # rails
-
-`sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev`
+```
+sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
 #  - had to y to continue
+```
 
 # setup ruby install env
 ```
@@ -91,25 +94,27 @@ source ~/.bash_profile
 rbenv install -v 2.2.3
 rbenv global 2.2.3
 ```
-
 # disable logging to save time on gems
 `echo "gem: --no-document" > ~/.gemrc`
 
+```
 gem install bundler
 gem install rails
 rbenv rehash
-
+```
 # javascript for parts of rails
-
-`sudo add-apt-repository ppa:chris-lea/node.js`
+```
+sudo add-apt-repository ppa:chris-lea/node.js
 -  enter to continue
-
+```
 # setup install files for node now
 `sudo apt-get update`
 
 # run install of node
-`sudo apt-get install nodejs`
+```
+sudo apt-get install nodejs
 -  Y to continue
+```
 ---
 
 ruby, rails, node, python, ansible
@@ -130,4 +135,18 @@ $ sudo apt update
 $ sudo apt install software-properties-common
 $ sudo apt-add-repository --yes --update ppa:ansible/ansible
 $ sudo apt install ansible
+```
+[Ansible ad - hoc](https://ansible-tips-and-tricks.readthedocs.io/en/latest/ansible/commands/)
+[Ansible host groups 2.0 versus below](https://ansible-tips-and-tricks.readthedocs.io/en/latest/ansible/inventory/#hosts-file) 
+
+Tests:
+
+incremented ... IP, port, natdnshostresolver1 (then without natdns), 
+reverted to no natdnshost, IP 2 off from first box, second tried just 2nd vm box & this worked - did ansibler start after - perhaps memory issue 
+ - no, but it's port issue if they are same - changed port's host 10122 to 10123 - success
+```
+targetbox.vm.network :private_network, ip: "192.168.100.187"
+targetbox.vm.network :forwarded_port, guest: 23, host: 10123, id: "ssh"
+
+config.vm.boot_timeout = 500
 ```
