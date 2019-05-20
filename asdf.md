@@ -121,3 +121,13 @@ Success!
 Phase 4 - virtubox with dual servers
 
 Phase 5 - can i vagrant a virtualbox which brings up another virtualbox with ansible?
+
+---
+
+Ansible box controller - 
+```
+$ sudo apt update
+$ sudo apt install software-properties-common
+$ sudo apt-add-repository --yes --update ppa:ansible/ansible
+$ sudo apt install ansible
+```
