@@ -212,3 +212,10 @@ $ rails new todos-api --api -T
 setup ... 
 
 `bundle exec rake rails:update:bin`
+
+---
+
+API calling ...
+
+built in only - hard way - only useful in tests where you can't gem in useful tools
+- Ruby docs on [Net::HTTP](https://docs.ruby-lang.org/en/2.0.0/Net/HTTP.html) - 2 call process, first process string into URI and then use best method {get|get_response|etc} to call URI
