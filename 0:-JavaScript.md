@@ -10,6 +10,7 @@
 * https://medium.com/dailyjs/tracing-or-debugging-vue-js-reactivity-the-computed-tree-9da0ba1df5f9
 * https://medium.com/dailyjs/i-never-understood-javascript-closures-9663703368e8
 * https://medium.com/dailyjs/data-visualization-libraries-for-react-developers-in-2019-a2b9c01262f8
+* [Dynamic Promise Chains (3 ways to sync with asynch)](https://medium.com/better-programming/dynamic-promise-chaining-af9c5cb87f2e)
 
 ```<div id="app"></div>
 new Vue({
