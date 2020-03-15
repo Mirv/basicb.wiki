@@ -25,3 +25,7 @@ you selected bar/!
 ```
 
 ---
+
+Best path arguments ...
+
+`echo $PATH | tr ":" "\n"`
