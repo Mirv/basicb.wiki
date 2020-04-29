@@ -169,6 +169,8 @@ sort cat tail | > uniq (only dupes next to each other, sort first)
 ---
 PSQL - postgres
 
+> Login to default user:  sudo -u postgres psql
+
 > * some user doesn't exist on fresh install (os directory most of time) - https://stackoverflow.com/questions/48177191/linux-fedora-cannot-run-psql-command-in-terminal-role-does-not-exist
 > * sudo apt update && sudo apt install postgres libpg-dev && gem install pg # Jared's magic
 > * sudo apt-get install postgresql libpq-dev  # jared's last step of fix to install files for postgres
