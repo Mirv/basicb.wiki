@@ -187,6 +187,14 @@ Official
 
 > http://www.postgresqltutorial.com/postgresql-create-database/
 
+Really good postgres
+
+https://chartio.com/resources/tutorials/how-to-set-the-default-user-password-in-postgresql/
+> postgres=# 
+> CREATE ROLE nolog_user WITH PASSWORD 'pass1';
+> CREATE ROLE mirv CREATEDB;
+ 
+
 Cloud9
 ```
 Step 1. Create a Cloud9 workspace.
